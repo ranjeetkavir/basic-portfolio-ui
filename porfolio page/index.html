@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavir's Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+
+  </style>
+</head>
+<body class="font-sans">
+
+    <!-- Navbar -->
+    <nav class="live-gradient fixed top-0 left-0 w-full shadow-md z-20">
+      <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <!-- Logo -->
+        <div class="text-2xl font-bold text-white">Kavir</div>
+  
+        <!-- Navigation Links -->
+        <div class="hidden md:flex items-center space-x-6">
+          <a href="#" class="relative text-white text-lg font-semibold hover-highlight py-2 px-4 rounded-lg">Home</a>
+          <a href="#" class="relative text-white text-lg font-semibold hover-highlight py-2 px-4 rounded-lg">About</a>
+          <a href="#" class="relative text-white text-lg font-semibold hover-highlight py-2 px-4 rounded-lg">Portfolio</a>
+          <a href="#" class="relative text-white text-lg font-semibold hover-highlight py-2 px-4 rounded-lg">Contact</a>
+        </div>
+  
+        <!-- Mobile Menu Button -->
+        <button class="block md:hidden text-white focus:outline-none" id="menu-toggle">☰</button>
+      </div>
+  
+      <!-- Mobile Menu -->
+      <div class="hidden md:hidden bg-white text-gray-800 space-y-2 py-2 px-6" id="mobile-menu">
+        <a href="#" class="block hover:bg-blue-500 hover:text-white rounded-lg py-2 px-4">Home</a>
+        <a href="#" class="block hover:bg-blue-500 hover:text-white rounded-lg py-2 px-4">About</a>
+        <a href="#" class="block hover:bg-blue-500 hover:text-white rounded-lg py-2 px-4">Portfolio</a>
+        <a href="#" class="block hover:bg-blue-500 hover:text-white rounded-lg py-2 px-4">Contact</a>
+      </div>
+    </nav>
+
+  <header class="h-screen flex flex-col lg:flex-row items-center justify-center bg-gray-900 relative overflow-hidden">
+    <!-- Text Content -->
+
+
+
+    
+    <div class="z-10 text-center lg:text-left p-6 lg:w-1/2">
+      <h1 class="text-5xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 via-red-500 to-purple-600 animate-bounce">
+        Hi, I'm <span class="text-blue-400">Kavir</span>
+      </h1>
+      <p class="mt-4 text-lg md:text-2xl text-gray-300 animate-pulse">
+        Web Developer | UI/UX Designer | React Enthusiast
+      </p>
+      <button class="mt-6 px-6 py-3 bg-blue-500 text-white font-semibold rounded-lg hover:bg-blue-600 transition">
+        Explore My Work
+      </button>
+    </div>
+  
+    <!-- Animated Image Area -->
+    <div class="relative w-full lg:w-1/2 flex justify-center items-center">
+      <!-- Main Image -->
+
+ <!-- Main Content Placeholder -->
+ 
+
+ 
+
+ <div class="image-container">
+    <img src="https://images.pexels.com/photos/27853697/pexels-photo-27853697/free-photo-of-a-man-taking-a-picture-with-his-camera.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load" alt="Profile" class="z-10">
+  </div>
+      
+      <!-- Floating Shapes -->
+      <div class="absolute w-40 h-40 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full blur-xl opacity-50 animate-spin-slow"></div>
+      <div class="absolute w-32 h-32 bg-gradient-to-r from-yellow-400 to-green-400 rounded-full blur-xl opacity-50 animate-bounce-slow"></div>
+      <div class="absolute w-24 h-24 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full blur-xl opacity-50 animate-pulse"></div>
+    </div>
+  
+    <!-- Background Floating Shapes -->
+    <div class="absolute top-20 left-10 w-32 h-32 bg-gradient-to-r from-green-500 to-blue-500 rounded-full blur-2xl opacity-40 animate-move"></div>
+    <div class="absolute bottom-20 right-20 w-44 h-44 bg-gradient-to-r from-pink-500 to-yellow-500 rounded-full blur-2xl opacity-40 animate-move-reverse"></div>
+  </header>
+  
+
+  <!-- About Section -->
+  <section id="about" class="py-12 bg-gray-800">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6">About Me</h2>
+      <p class="text-lg leading-relaxed">
+        I'm a passionate developer with expertise in HTML, CSS, JavaScript, Tailwind CSS, Adobe Photoshop, React, and more.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="py-12 bg-gray-800">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-6 text-center text-white">My Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        
+        <!-- Skill: HTML -->
+        <div class="skill-box relative bg-gray-700 text-white rounded-lg p-4 flex items-center justify-center text-center hover:bg-blue-500 transition duration-300">
+          <span class="absolute inset-0 flex items-center justify-center font-semibold text-xl">HTML</span>
+          <div class="percentage absolute inset-0 bg-blue-600 text-white text-2xl font-bold flex items-center justify-center rounded-lg opacity-0 hover:opacity-100 transition duration-300">
+            90%
+          </div>
+        </div>
+  
+        <!-- Skill: CSS -->
+        <div class="skill-box relative bg-gray-700 text-white rounded-lg p-4 flex items-center justify-center text-center hover:bg-green-500 transition duration-300">
+          <span class="absolute inset-0 flex items-center justify-center font-semibold text-xl">CSS</span>
+          <div class="percentage absolute inset-0 bg-green-600 text-white text-2xl font-bold flex items-center justify-center rounded-lg opacity-0 hover:opacity-100 transition duration-300">
+            85%
+          </div>
+        </div>
+  
+        <!-- Skill: JavaScript -->
+        <div class="skill-box relative bg-gray-700 text-white rounded-lg p-4 flex items-center justify-center text-center hover:bg-yellow-500 transition duration-300">
+          <span class="absolute inset-0 flex items-center justify-center font-semibold text-xl">JavaScript</span>
+          <div class="percentage absolute inset-0 bg-yellow-600 text-white text-2xl font-bold flex items-center justify-center rounded-lg opacity-0 hover:opacity-100 transition duration-300">
+            80%
+          </div>
+        </div>
+  
+        <!-- Skill: React -->
+        <div class="skill-box relative bg-gray-700 text-white rounded-lg p-4 flex items-center justify-center text-center hover:bg-purple-500 transition duration-300">
+          <span class="absolute inset-0 flex items-center justify-center font-semibold text-xl">React</span>
+          <div class="percentage absolute inset-0 bg-purple-600 text-white text-2xl font-bold flex items-center justify-center rounded-lg opacity-0 hover:opacity-100 transition duration-300">
+            50%
+          </div>
+        </div>
+  
+        <!-- Skill: Tailwind -->
+        <div class="skill-box relative bg-gray-700 text-white rounded-lg p-4 flex items-center justify-center text-center hover:bg-cyan-500 transition duration-300">
+          <span class="absolute inset-0 flex items-center justify-center font-semibold text-xl">Tailwind</span>
+          <div class="percentage absolute inset-0 bg-cyan-600 text-white text-2xl font-bold flex items-center justify-center rounded-lg opacity-0 hover:opacity-100 transition duration-300">
+            70%
+          </div>
+        </div>
+  
+        <!-- Skill: Photoshop -->
+        <div class="skill-box relative bg-gray-700 text-white rounded-lg p-4 flex items-center justify-center text-center hover:bg-pink-500 transition duration-300">
+          <span class="absolute inset-0 flex items-center justify-center font-semibold text-xl">Photoshop</span>
+          <div class="percentage absolute inset-0 bg-pink-600 text-white text-2xl font-bold flex items-center justify-center rounded-lg opacity-0 hover:opacity-100 transition duration-300">
+            60%
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-blue-500 to-purple-600 py-6">
+    <div class="container mx-auto text-center text-white">
+      <p class="text-lg font-bold">Designed by Kavir</p>
+      <div class="flex justify-center space-x-4 mt-4">
+        <a href="#" class="hover:scale-110 transform transition">🔗 LinkedIn</a>
+        <a href="#" class="hover:scale-110 transform transition">🌐 GitHub</a>
+        <a href="#" class="hover:scale-110 transform transition">📧 Email</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
